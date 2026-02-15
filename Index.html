@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Rayaans Cinema</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Rayaans Cinema</h1>
+<h2 id="welcome"></h2>
+
+<button onclick="logout()">Logout</button>
+
+<br><br>
+
+<input
+  type="text"
+  id="search"
+  placeholder="Search movies..."
+  onkeyup="searchMovies()"
+/>
+
+<h2>Movies</h2>
+
+<div id="movieList"></div>
+
+<br>
+
+<video id="player" width="600" controls></video>
+
+<script src="app.js"></script>
+</body>
+</html>
