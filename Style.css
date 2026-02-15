@@ -6,29 +6,36 @@ body {
   color: white;
 
   background: linear-gradient(
-    to right,
+    270deg,
     red,
     orange,
     yellow,
     green,
+    cyan,
     blue,
-    indigo,
     violet
   );
+  background-size: 1400% 1400%;
+  animation: rainbowBG 15s ease infinite;
 }
 
-button:hover {
-  background: darkred;
+@keyframes rainbowBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
 }
 
-#movieList button {
-  display: block;
-  margin: 10px auto;
-  width: 200px;
-}
-
-h1, h2, input, button, video {
+/* Make content readable */
+h1, h2, p, input, button, video {
   background: rgba(0, 0, 0, 0.4);
   padding: 10px;
   border-radius: 10px;
+  display: inline-block;
+  margin: 8px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-size: 16px;
 }
